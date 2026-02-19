@@ -24,7 +24,9 @@ po = A @ B
 print(po)
 # The inner dimensions must match.
 
-(2,3) @ (2,2)
+# p = (2,3) @ (2,2)
 # this will fail as 3 != 2
 
-
+# Identity matrix
+I = np.eye(3)
+print(I)
