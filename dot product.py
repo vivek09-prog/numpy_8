@@ -30,3 +30,6 @@ print(po)
 # Identity matrix
 I = np.eye(3)
 print(I)
+
+#Inverse
+In = np.linalg.inv 
